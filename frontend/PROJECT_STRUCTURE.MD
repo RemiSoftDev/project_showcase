@@ -1,3 +1,5 @@
+# Frontend (flutter) project structure
+
 ```
 📦lib
  ┣ 📂app
